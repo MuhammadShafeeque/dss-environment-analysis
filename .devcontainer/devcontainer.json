@@ -4,7 +4,7 @@
 		"dockerfile": "Dockerfile"
 	},
 	"features": {
-		"ghcr.io/devcontainers-extra/features/ruff:1": {}
+		"ghcr.io/devcontainers-extra/features/ruff:2": {}
 	},
 	"postCreateCommand": "uv venv && uv pip install -e .[dev]",
 	"remoteUser": "root",
